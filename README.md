@@ -63,12 +63,11 @@ Based on these behavioral patterns, segment-specific commercial strategies were 
 
 ## 8. Repository Structure
 
-Customer-Segmentation-KMeans/
-│
-├── HadilMekcem23.ipynb
-├── HadilMekcem23.pdf
-├── README.md
-└── .gitignore
+Customer-Segmentation-KMeans
+ - HadilMekcem23.ipynb
+ -  HadilMekcem23.pdf
+ -  README.md
+ -   gitignore
 
 ### Author
 
